@@ -204,3 +204,19 @@ footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 0 1
 }
 .alt-item strong { color: var(--ink); }
 .alt-item span { color: var(--muted); }
+.fuel-table .num { text-align: left; }
+.fuel-steps {
+  margin: 10px 0 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 8px;
+  font-size: .93rem;
+}
+.fuel-bullets {
+  margin: 10px 0 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 8px;
+  font-size: .93rem;
+  color: var(--ink);
+}

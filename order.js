@@ -71,7 +71,7 @@
 
   root.innerHTML = `
     <header class="hero">
-      <p class="back"><a href="index.html">← 回行程</a></p>
+      <p class="back"><a href="index.html">← 回行程</a> · <a href="fuel.html">加油指南</a></p>
       <h1>兩大兩小點單</h1>
       <p>中文菜名為主（下方小字韓文對照）；金額附台幣粗估（約 1,000 韓元 ≈ 25 台幣）</p>
     </header>

@@ -83,6 +83,7 @@
       ${trip.days.map((d) => `<button type="button" data-day="${d.id}">D${d.id}<small>${esc(d.date)}</small></button>`).join("")}
       <button type="button" data-day="0">資訊<small>航班・現金</small></button>
       <a class="tab-link" href="order.html">點單<small>分項估價</small></a>
+      <a class="tab-link" href="fuel.html">加油<small>自助步驟</small></a>
     </nav>
     <main>${trip.days.map(day).join("")}${info()}</main>
     <footer>營業時間、票價為出發前查詢，以現場為準。</footer>`;
