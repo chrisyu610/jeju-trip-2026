@@ -158,7 +158,13 @@ footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 0 1
 .price-table thead th { color: var(--muted); font-weight: 600; font-size: .78rem; }
 .price-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .price-table .dish { min-width: 9em; }
+.price-table .dish .zh { font-weight: 700; color: var(--ink); line-height: 1.35; }
+.price-table .dish .ko-line { margin-top: 2px; font-size: .78rem; font-weight: 400; color: var(--muted); }
+.price-table .money { white-space: normal; }
+.price-table .money .krw { display: block; font-weight: 700; }
+.price-table .money .twd { display: block; margin-top: 2px; font-size: .75rem; font-weight: 500; color: var(--muted); }
 .price-table .sub { font-weight: 700; color: var(--ink); }
+.total-note { margin: 8px 0 0; font-size: .82rem; color: var(--muted); }
 .price-table tfoot th,
 .price-table tfoot td {
   border-bottom: 0;
