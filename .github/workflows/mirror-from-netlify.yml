@@ -1,0 +1,65 @@
+# Vault 合進 main → Netlify 先上線 → 此 workflow 把靜態檔鏡像進 GitHub Pages
+name: Mirror from Netlify
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Free 方案排程可能延遲；5 分鐘一次夠旅途更新用
+    - cron: "*/5 * * * *"
+  # 公開庫自己改 workflow 時也跑一次
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/mirror-from-netlify.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-from-netlify
+  cancel-in-progress: true
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pull site files from Netlify production
+        env:
+          NETLIFY_URL: https://jeju-family-2026.netlify.app
+        run: |
+          set -euo pipefail
+          files=(
+            index.html
+            app.js
+            data.js
+            styles.css
+            order.html
+            order.js
+            order-data.js
+            robots.txt
+            netlify.toml
+            vercel.json
+          )
+          for f in "${files[@]}"; do
+            echo "fetch $f"
+            curl -fsSL "$NETLIFY_URL/$f" -o "$f"
+          done
+          touch .nojekyll
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Already in sync with Netlify."
+            exit 0
+          fi
+          git commit -m "sync: mirror jeju-site from Netlify"
+          git push
