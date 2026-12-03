@@ -33,7 +33,7 @@ jobs:
           NETLIFY_URL: https://jeju-family-2026.netlify.app
         run: |
           set -euo pipefail
-          files=(
+          required=(
             index.html
             app.js
             data.js
@@ -42,12 +42,18 @@ jobs:
             order.js
             order-data.js
             robots.txt
+          )
+          optional=(
             netlify.toml
             vercel.json
           )
-          for f in "${files[@]}"; do
+          for f in "${required[@]}"; do
             echo "fetch $f"
             curl -fsSL "$NETLIFY_URL/$f" -o "$f"
+          done
+          for f in "${optional[@]}"; do
+            echo "fetch optional $f"
+            curl -fsSL "$NETLIFY_URL/$f" -o "$f" || echo "(skip $f)"
           done
           touch .nojekyll
 
