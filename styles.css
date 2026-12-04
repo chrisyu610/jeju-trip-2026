@@ -75,6 +75,10 @@ body {
 .tools .tab-link small { color: #a56a3a; }
 .tools .tab-link.fuel { background: #e8f6ef; border-color: #b7e0c8; color: #1f7a4d; }
 .tools .tab-link.fuel small { color: #3d8f63; }
+.tools .tab-link.toilet { background: #e8eef8; border-color: #b8c8e0; color: #2f4f7a; }
+.tools .tab-link.toilet small { color: #5a6f8f; }
+.toilet-list .card h3 { font-size: 1.05rem; }
+.toilet-page .tabs { top: 0; }
 main { max-width: 720px; margin: 0 auto; padding: 16px 14px 40px; }
 .day-head { margin-bottom: 14px; }
 .eyebrow { margin: 0; color: var(--sun); font-weight: 700; font-size: .85rem; }

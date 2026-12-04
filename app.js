@@ -87,6 +87,7 @@
       <p class="hero-tools">
         <a href="order.html">點單建議</a>
         <a href="fuel.html">加油指南</a>
+        <a href="toilet.html">廁所備忘</a>
       </p>
     </header>
     <nav class="tabs">
@@ -96,6 +97,7 @@
     <nav class="tools">
       <a class="tab-link" href="order.html">點單<small>分項估價</small></a>
       <a class="tab-link fuel" href="fuel.html">加油<small>自助步驟</small></a>
+      <a class="tab-link toilet" href="toilet.html">廁所<small>停點備忘</small></a>
     </nav>
     <main>${trip.days.map(day).join("")}${info()}</main>
     <footer>營業時間、票價為出發前查詢，以現場為準。</footer>`;

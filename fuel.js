@@ -5,6 +5,10 @@
       <p class="back"><a href="index.html">← 回行程</a></p>
       <h1>加油指南</h1>
       <p>Seltos 是汽油・滿油取還・自助選「휘발유 → 가득」</p>
+      <p class="hero-tools">
+        <a href="order.html">點單建議</a>
+        <a href="toilet.html">廁所備忘</a>
+      </p>
     </header>
 
     <main class="order-main">
