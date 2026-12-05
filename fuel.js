@@ -70,6 +70,7 @@
         </ul>
         <div class="btns">
           <a class="btn naver" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%20%EC%A3%BC%EC%9C%A0%EC%86%8C" target="_blank" rel="noopener">Naver 搜加油站</a>
+          <a class="btn kakao" href="https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%20%EC%A3%BC%EC%9C%A0%EC%86%8C" target="_blank" rel="noopener">Kakao 搜加油站</a>
           <a class="btn link" href="https://map.naver.com/p/entry/place/11704744" target="_blank" rel="noopener">還車點 Autohouse</a>
           <a class="btn order" href="index.html#d5">回 Day 5 行程</a>
         </div>

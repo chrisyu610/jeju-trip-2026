@@ -12,11 +12,13 @@
       : "https://map.naver.com/p/search/" + encodeURIComponent(q);
   };
   const google = (q) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+  const kakao = (q) => "https://map.kakao.com/link/search/" + encodeURIComponent(q);
 
   function mapButtons(ko) {
     if (!ko) return "";
     return `<div class="btns small">
       <a class="btn naver" href="${naver(ko)}" target="_blank" rel="noopener">Naver</a>
+      <a class="btn kakao" href="${kakao(ko)}" target="_blank" rel="noopener">Kakao</a>
       <a class="btn google" href="${google(ko)}" target="_blank" rel="noopener">Google</a>
       <button class="btn copy" type="button" data-copy="${esc(ko)}">複製</button>
     </div>`;
@@ -157,6 +159,7 @@
         <h2>查公廁地圖</h2>
         <div class="btns">
           <a class="btn naver" href="https://map.naver.com/p/search/%EA%B3%B5%EC%A4%91%ED%99%94%EC%9E%A5%EC%8B%A4" target="_blank" rel="noopener">Naver 공중화장실</a>
+          <a class="btn kakao" href="https://map.kakao.com/link/search/%EA%B3%B5%EC%A4%91%ED%99%94%EC%9E%A5%EC%8B%A4" target="_blank" rel="noopener">Kakao 공중화장실</a>
           <a class="btn link" href="https://www.toilet.go.kr/" target="_blank" rel="noopener">toilet.go.kr</a>
           <a class="btn google" href="https://life.mustarddata.com/public-restroom/jeju/" target="_blank" rel="noopener">濟州公廁彙整</a>
         </div>

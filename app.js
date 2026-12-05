@@ -12,12 +12,14 @@
       : "https://map.naver.com/p/search/" + encodeURIComponent(q);
   };
   const google = (q) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+  const kakao = (q) => "https://map.kakao.com/link/search/" + encodeURIComponent(q);
 
   function mapButtons(ko, small) {
     if (!ko) return "";
     const cls = small ? "btns small" : "btns";
     return `<div class="${cls}">
       <a class="btn naver" href="${naver(ko)}" target="_blank" rel="noopener">Naver</a>
+      <a class="btn kakao" href="${kakao(ko)}" target="_blank" rel="noopener">Kakao</a>
       <a class="btn google" href="${google(ko)}" target="_blank" rel="noopener">Google</a>
       <button class="btn copy" type="button" data-copy="${esc(ko)}">複製</button>
     </div>`;
@@ -83,7 +85,7 @@
   root.innerHTML = `
     <header class="hero">
       <h1>${esc(trip.title)}</h1>
-      <p>${esc(trip.dates)}・真航空 LJ942／LJ941・點「Naver」直接導航</p>
+      <p>${esc(trip.dates)}・真航空 LJ942／LJ941・點「Naver」或「Kakao」導航</p>
       <p class="hero-tools">
         <a href="order.html">點單建議</a>
         <a href="fuel.html">加油指南</a>

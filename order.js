@@ -41,7 +41,15 @@
       )
       .join("");
     const links = (o.links || [])
-      .map((l) => `<a class="btn link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
+      .map((l) => {
+        const label = l.label || "";
+        const cls = /^Naver/i.test(label)
+          ? "naver"
+          : /^Kakao/i.test(label)
+            ? "kakao"
+            : "link";
+        return `<a class="btn ${cls}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+      })
       .join("");
     const alts = (o.alts || [])
       .map((a) => `<li class="alt-item"><strong>${esc(a.title)}</strong><span>${esc(a.body)}</span></li>`)

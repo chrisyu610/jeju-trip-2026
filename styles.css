@@ -6,6 +6,7 @@
   --sea: #0f4c5c;
   --sun: #f28c4b;
   --naver: #03c75a;
+  --kakao: #fee500;
   --line: #e3ddd2;
 }
 * { box-sizing: border-box; }
@@ -125,6 +126,7 @@ dl.logistics dd { color: var(--ink); }
   cursor: pointer;
 }
 .btn.naver { background: var(--naver); color: #fff; }
+.btn.kakao { background: var(--kakao); color: #191919; }
 .btn.google { background: #e8f0fe; color: #1a5fd0; }
 .btn.copy { background: #f1ede4; color: var(--muted); }
 .btns.small { margin-top: 6px; gap: 6px; }

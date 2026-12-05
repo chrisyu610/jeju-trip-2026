@@ -17,6 +17,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1070951385" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%97%90%EA%B7%B8%EB%93%9C%EB%9E%8D%20%EC%A0%9C%EC%A3%BC%EA%B3%B5%ED%95%AD" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=ylpTxbKPnlJo" },
       { label: "官網菜單", url: "https://eggdrop.com/menu" }
     ]
@@ -39,6 +40,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/38704266" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%95%A0%EC%9B%94%EC%9D%80%ED%98%9C%EC%A0%84%EB%B3%B5" },
       { label: "菜單彙整", url: "https://jeju.matjipnote.com/jejusi/eunhye-jeonbok-aewol/" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=8dQrQRKO8lHP" }
     ]
@@ -60,6 +62,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/63045505" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%EA%B9%80%EB%A7%8C%EB%B3%B5%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A0%90" },
       { label: "Eatbob 菜單", url: "https://eatbob.com/p/2185536" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=9mUmHn3mdo8U" }
     ]
@@ -79,6 +82,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1177023049" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%98%81%EB%AA%A9%EC%9D%B4%EB%84%A4%20%ED%91%9C%EC%84%A0" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=euTEbUDeZdFn" }
     ]
   },
@@ -102,6 +106,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "매일통닭 Naver", url: "https://map.naver.com/p/search/%EB%A7%A4%EC%9D%BC%ED%86%B5%EB%8B%AD%20%EC%84%9C%EA%B7%80%ED%8F%AC" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5%EA%B3%B5%EC%98%81%EC%A3%BC%EC%B0%A8%EC%9E%A5" },
       { label: "다정이네", url: "https://www.diningcode.com/profile.php?rid=jiS9adGROQBi" },
       { label: "할머니떡집", url: "https://www.diningcode.com/profile.php?rid=F4xHZp6lTePW" },
       { label: "市場停車", url: "https://map.naver.com/p/entry/place/17043242" }
@@ -121,7 +126,8 @@ window.ORDERS = [
       { title: "備選 B・換店", body: "楊氏家鮑魚刀削麵×3～4；約 3.3–4.4 萬韓元（約 NT$825–1,100）。" }
     ],
     links: [
-      { label: "Naver 地圖", url: "https://map.naver.com/p/entry/place/13224752" }
+      { label: "Naver 地圖", url: "https://map.naver.com/p/entry/place/13224752" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%EB%AF%BC%EC%86%8D%EC%98%A4%EC%9D%BC%EC%9E%A5" },
     ]
   },
   {
@@ -144,6 +150,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1249805999" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%88%99%EC%84%B1%EB%8F%84%20%EB%B3%B8%EC%A0%90" },
       { label: "菜單彙整", url: "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%88%99%EC%84%B1%EB%8F%84-%EC%A0%9C%EC%A3%BC%EB%B3%B8%EC%A0%90" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=ax5XxH7fRRkQ" }
     ]
@@ -164,6 +171,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1422544447" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EB%9F%B0%EB%8D%98%EB%B2%A0%EC%9D%B4%EA%B8%80%EB%AE%A4%EC%A7%80%EC%97%84%20%EC%A0%9C%EC%A3%BC" },
       { label: "菜單整理", url: "https://redapple1052.tistory.com/entry/%EC%A0%9C%EC%A3%BC%EB%8F%84-%EB%9F%B0%EB%8D%98%EB%B2%A0%EC%9D%B4%EA%B8%80%EB%AE%A4%EC%A7%80%EC%97%84-%EC%A0%9C%EC%A3%BC-%EB%B0%A9%EB%AC%B8%ED%9B%84%EA%B8%B0-%EB%A9%94%EB%89%B4-%EC%9B%A8%EC%9D%B4%ED%8C%85-%EC%A3%BC%EC%B0%A8-%ED%8C%81" }
     ]
   },
@@ -184,6 +192,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/11609038" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%98%A4%EC%A1%B0%ED%95%B4%EB%85%80%EC%9D%98%EC%A7%91" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=3efAfsCPJuD8" },
       { label: "Siksin", url: "https://www.siksinhot.com/P/272942" }
     ]
@@ -206,6 +215,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/36176385" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EB%B2%B5%EB%94%94%20%EA%B9%80%EB%85%95" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=73VwfOhuUH1t" },
       { label: "Siksin", url: "https://www.siksinhot.com/P/369055" }
     ]
@@ -225,6 +235,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver 搜尋", url: "https://map.naver.com/p/search/%EC%95%84%EB%B2%A0%EB%B2%A0%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC%20%EC%A0%9C%EC%A3%BC" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%95%84%EB%B2%A0%EB%B2%A0%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC%20%EC%A0%9C%EC%A3%BC" },
       { label: "Siksin", url: "https://www.siksinhot.com/P/1217632" }
     ]
   },
@@ -245,6 +256,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1979345055" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%84%9C%EC%84%9C%EB%B0%A9%EC%88%AF%EB%B6%88%EB%8B%AD%EA%B0%88%EB%B9%84" },
       { label: "Polle 메뉴", url: "https://polle.com/place/4pRzFv/%EC%84%9C%EC%84%9C%EB%B0%A9%20%EC%88%AF%EB%B6%88%EB%8B%AD%EA%B0%88%EB%B9%84" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=qaLElxtjlzN7" }
     ]
@@ -264,6 +276,7 @@ window.ORDERS = [
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1497347671" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%96%91%EC%94%A8%EB%84%A4%20%EC%A0%9C%EC%A3%BC%EC%A0%84%EB%B3%B5%EC%B9%BC%EA%B5%AD%EC%88%98" },
       { label: "Diningcode", url: "https://www.diningcode.com/profile.php?rid=aoHTPnkaoJKL" },
       { label: "Hongsi", url: "https://hongsi.io/place/p/9f5c75b5-6473-434e-b79f-125eaf6c8e8c" }
     ]
