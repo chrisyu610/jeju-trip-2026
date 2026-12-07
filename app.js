@@ -31,7 +31,12 @@
       it.park ? `<div><dt>停車</dt><dd>${esc(it.park)}</dd></div>` : ""
     ].join("");
     const alts = (it.alts || [])
-      .map((a) => `<li><span>${esc(a.name)}</span>${mapButtons(a.ko, true)}</li>`)
+      .map((a) => {
+        const orderBtn = a.order
+          ? `<a class="btn order" href="order.html#${esc(a.order)}">點單</a>`
+          : "";
+        return `<li><span>${esc(a.name)}</span>${mapButtons(a.ko, true)}${orderBtn}</li>`;
+      })
       .join("");
     return `<li class="stop">
       <time>${esc(it.t)}</time>

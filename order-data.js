@@ -167,12 +167,76 @@ window.ORDERS = [
     total: "40000-55000",
     alts: [
       { title: "備選 A・三明治組合", body: "Brick Lane 三明治×2＋貝果×2；合計仍約 4–5.5 萬韓元（約 NT$1,000–1,375）。" },
-      { title: "備選 B・少排隊", body: "Audrang 蒜味長棍（마농바게트）×1～2，約 7,300 韓元／條（約 NT$180）。" }
+      { title: "備選 B・少排隊", body: "Audrang 蒜味長棍（마농바게트）×1～2，約 7,300 韓元／條（約 NT$180）。" },
+      { title: "備選 C・改 Elin 附近", body: "見下方巴黎／옛날국밥／올래국수三筆點單。" }
     ],
     links: [
       { label: "Naver", url: "https://map.naver.com/p/entry/place/1422544447" },
       { label: "Kakao", url: "https://map.kakao.com/link/search/%EB%9F%B0%EB%8D%98%EB%B2%A0%EC%9D%B4%EA%B8%80%EB%AE%A4%EC%A7%80%EC%97%84%20%EC%A0%9C%EC%A3%BC" },
       { label: "菜單整理", url: "https://redapple1052.tistory.com/entry/%EC%A0%9C%EC%A3%BC%EB%8F%84-%EB%9F%B0%EB%8D%98%EB%B2%A0%EC%9D%B4%EA%B8%80%EB%AE%A4%EC%A7%80%EC%97%84-%EC%A0%9C%EC%A3%BC-%EB%B0%A9%EB%AC%B8%ED%9B%84%EA%B8%B0-%EB%A9%94%EB%89%B4-%EC%9B%A8%EC%9D%B4%ED%8C%85-%EC%A3%BC%EC%B0%A8-%ED%8C%81" }
+    ]
+  },
+  {
+    id: "elin-paris",
+    day: "備選早｜Elin 旁",
+    name: "巴黎貝可 濟州三다（파리바게뜨 제주삼다점）",
+    tip: "走路約 3–4 分；07:00 開。趕倫敦貝果／東門時外帶最穩。",
+    items: [
+      { zh: "三種口味早安三明治", ko: "3가지 맛 굿모닝 샌드위치", qty: "×2", unit: 7900, sub: 15800 },
+      { zh: "火腿蛋三明治", ko: "토종효모빵 햄&에그 샌드위치", qty: "×2", unit: 7700, sub: 15400 },
+      { zh: "鮮奶 200ml", ko: "아침&후레쉬우유 200ml", qty: "×2～4", unit: 1700, sub: "3400-6800" }
+    ],
+    total: "35000-38000",
+    alts: [
+      { title: "備選 A・更省／偏小孩", body: "法式吐司／蛋培根吐司（파리의 토스트／에그베이컨 토스트，約 4,500）×4 ≈ 18,000 韓元（約 NT$450）。" },
+      { title: "備選 B・只要墊肚子", body: "任意三明治×2＋牛奶×2 ≈ 2 萬韓元內（約 NT$500）。" },
+      { title: "換店・GS25", body: "三角飯糰／三明治×4＋飲料；精確價文件未記載，粗估 1.5–2.5 萬韓元（約 NT$375–625）。" }
+    ],
+    links: [
+      { label: "Naver", url: "https://map.naver.com/p/entry/place/1899996935" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8B%A4%EC%A0%90" },
+      { label: "Passorder 參考", url: "https://app.passorder.co.kr/normal/7b5be6c5-4381-4ef8-b6b0-f25846e82838/menus" }
+    ]
+  },
+  {
+    id: "elin-gukbap",
+    day: "備選早｜Elin 旁",
+    name: "옛날국밥（幾乎隔壁）",
+    tip: "은남1길 5；08:00 開、週一休。避開肥腸類；看板與外送 App 價可能差 ±2–5 千。",
+    items: [
+      { zh: "肉湯飯（看板約）", ko: "따로국밥", qty: "×2", unit: 10000, sub: 20000 },
+      { zh: "豬骨湯麵（看板約）", ko: "고기국수", qty: "×2", unit: 10000, sub: 20000 }
+    ],
+    total: 40000,
+    alts: [
+      { title: "備選 A・全湯飯", body: "따로국밥×4 ≈ 40,000 韓元（約 NT$1,000）；追加白飯看板寫免費。" },
+      { title: "備選 B・全湯麵／冷麵", body: "고기국수×4，或小孩改김치말이／비빔／멸치국수（看板約 7,000）。" },
+      { title: "避開", body: "창도름／막창（肥腸）국밥・수육；小孩通常不愛且較貴。" }
+    ],
+    links: [
+      { label: "Naver", url: "https://map.naver.com/p/entry/place/16850756" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%98%9B%EB%82%A0%EA%B5%AD%EB%B0%A5%20%EC%A0%9C%EC%A3%BC%20%EC%9D%80%EB%82%A8" }
+    ]
+  },
+  {
+    id: "elin-ollae",
+    day: "備選早｜Elin 旁",
+    name: "올래국수 본점",
+    tip: "幾乎只賣고기국수；櫃檯先點再等。週日休；常排隊。",
+    items: [
+      { zh: "豬肉湯麵（幾乎唯一菜單）", ko: "고기국수", qty: "×4", unit: 11000, sub: 44000 },
+      { zh: "（可選）汽水／可樂", ko: "사이다／콜라", qty: "×0～2", unit: 2000, sub: "0-4000" }
+    ],
+    total: "44000-48000",
+    alts: [
+      { title: "備選 A・胃口小", body: "大人×2＋小孩分碗（可否小份文件未記載）。" },
+      { title: "備選 B・改隔壁", body: "排隊太長就回옛날국밥（見上一筆）。" }
+    ],
+    links: [
+      { label: "Naver", url: "https://map.naver.com/p/entry/place/11866447" },
+      { label: "Kakao", url: "https://map.kakao.com/link/search/%EC%98%AC%EB%9E%98%EA%B5%AD%EC%88%98" },
+      { label: "맛집노트", url: "https://jeju.matjipnote.com/jejusi/ollae-guksu/" },
+      { label: "Siksin", url: "https://www.siksinhot.com/P/6703" }
     ]
   },
   {
