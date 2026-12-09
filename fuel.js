@@ -63,9 +63,10 @@
         <p class="eyebrow">何時加</p>
         <h2>時機建議</h2>
         <ul class="fuel-bullets">
-          <li><strong>Day 5</strong>：行程 18:45 附近加油站；中午已加滿就跳過。不要卡還車前 30 分才加。</li>
+          <li><strong>Day 5（12/9）</strong>：約 18:15–18:45 順路加滿；已加滿就跳過。不要卡還車前 30 分才加。</li>
+          <li><strong>今日建議（市區最低約 1,864／L）</strong>：有去道頭 → <strong>도두 self 주유소</strong>；否則 <strong>합동청사주유소</strong>（연삼로）或 <strong>우리주유소</strong>（서광로，近還車）。勿為省錢開去西歸浦。</li>
           <li>可 Day 4 晚在蓮洞／市區先加滿，或還車當天提早加。</li>
-          <li>Naver Map 可看即時油價；西歸浦一帶有時比濟州市區便宜。</li>
+          <li>Naver Map 可看即時油價；現場招牌為準。</li>
           <li>東部／山區加油站較疏，油量剩 <strong>1/4～1/3</strong> 就找機會加。</li>
         </ul>
         <div class="btns">
